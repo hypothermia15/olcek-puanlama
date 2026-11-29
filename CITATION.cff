@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+type: software
+message: "Bu ölçek puanlama aracını veya çalışma kitabını kullanırsanız lütfen aşağıdaki gibi atıf yapın."
+title: "Ölçek Puanlama: Çocuk ve Ergen Psikiyatrisinde 51 Ölçek İçin Hesaplayıcı ve Excel Şablonu"
+authors:
+  - family-names: "Usta"
+    given-names: "Miraç Barış"
+    affiliation: "Ondokuz Mayıs University, Faculty of Medicine, Department of Child and Adolescent Psychiatry"
+    orcid: "https://orcid.org/0000-0002-1573-3165"
+date-released: 2026-11-29
+url: "https://hypothermia15.github.io/olcek-puanlama/"
+repository-code: "https://github.com/hypothermia15/olcek-puanlama"
+abstract: "Çocuk ve ergen psikiyatrisinde kullanılan 51 ölçeğin ham puanlama formüllerini içeren, verileri yalnızca tarayıcıda işleyen tek dosyalık hesaplayıcı ve Excel çalışma kitabı."
+keywords:
+  - child-psychiatry
+  - psychiatry
+  - rating-scales
+  - psychometric-scoring
+  - clinical-tools
+  - medical-education
+  - turkish

@@ -1,0 +1,266 @@
+[
+  {
+    "no": 1,
+    "sheet": "SRS",
+    "name": "SRS-2",
+    "title": "[Doğrulama] SRS-2 — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "Ters maddeler doğru. \"Kesme 80?\" ham puan için doğrulanmış bir değer değil; SRS-2 T puanıyla yorumlanır. Alt ölçekler (SCI/RRB) hesaplanmıyor.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** SRS-2\n- **Excel sayfa adı:** `SRS`\n- **Madde sayısı:** 65\n- **Yanıt aralığı:** 0–3\n- **Hesaplanan çıktılar (1):** TOPLAM (ham)\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> Ters maddeler doğru. \"Kesme 80?\" ham puan için doğrulanmış bir değer değil; SRS-2 T puanıyla yorumlanır. Alt ölçekler (SCI/RRB) hesaplanmıyor.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 2,
+    "sheet": "ROSENBERG BENLİK SAYGISI",
+    "name": "Rosenberg Benlik Saygısı (yalnız 1. alt ölçek)",
+    "title": "[Doğrulama] Rosenberg Benlik Saygısı (yalnız 1. alt ölçek) — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "2–12. alt ölçeklerde aynı formülde hem (2−x), (x−1) hem ham x kullanılıyor; 0/1 da girilse 1/2 de girilse bazı maddeler yanlış ölçekte toplanır. \"İşaretli maddeler\" notları hangi maddeye ait olduğunu göstermiyor. Çuhadaroğlu (1986) anahtarıyla madde madde kontrol edilmeli. Benlik Saygısı alt ölçeği Likert toplamı olarak hesaplanıyor; özgün Türkçe puanlama Guttman (0–6) tipidir.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** Rosenberg Benlik Saygısı (yalnız 1. alt ölçek)\n- **Excel sayfa adı:** `ROSENBERG BENLİK SAYGISI`\n- **Madde sayısı:** 10\n- **Yanıt aralığı:** 1–4\n- **Hesaplanan çıktılar (1):** Benlik Saygısı\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> 2–12. alt ölçeklerde aynı formülde hem (2−x), (x−1) hem ham x kullanılıyor; 0/1 da girilse 1/2 de girilse bazı maddeler yanlış ölçekte toplanır. \"İşaretli maddeler\" notları hangi maddeye ait olduğunu göstermiyor. Çuhadaroğlu (1986) anahtarıyla madde madde kontrol edilmeli. Benlik Saygısı alt ölçeği Likert toplamı olarak hesaplanıyor; özgün Türkçe puanlama Guttman (0–6) tipidir.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 3,
+    "sheet": "MAUDSLEY OKB",
+    "name": "Maudsley OKB Soru Listesi (MOKSL)",
+    "title": "[Doğrulama] Maudsley OKB Soru Listesi (MOKSL) — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "Kontrol, temizlik, yavaşlık, kuşku maddeleri Hodgson-Rachman anahtarıyla birebir uyumlu. Ruminasyon (2, 8, 31, 37) teyit edilemedi. Hücrelere \"anahtar yönde\" yanıt (1/0) girilmeli; bazı maddeler \"Yanlış\" yanıtla puan alır. Toplam formülü yok.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** Maudsley OKB Soru Listesi (MOKSL)\n- **Excel sayfa adı:** `MAUDSLEY OKB`\n- **Madde sayısı:** 37\n- **Yanıt aralığı:** 0–1\n- **Hesaplanan çıktılar (5):** Kontrol etme, Temizlik, Yavaşlık, Kuşku, Ruminasyon\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> Kontrol, temizlik, yavaşlık, kuşku maddeleri Hodgson-Rachman anahtarıyla birebir uyumlu. Ruminasyon (2, 8, 31, 37) teyit edilemedi. Hücrelere \"anahtar yönde\" yanıt (1/0) girilmeli; bazı maddeler \"Yanlış\" yanıtla puan alır. Toplam formülü yok.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 4,
+    "sheet": "BUSS PERRY SALDIRGANLIK ÖLÇEĞİ",
+    "name": "Buss-Perry Saldırganlık Ölçeği",
+    "title": "[Doğrulama] Buss-Perry Saldırganlık Ölçeği — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "Kesme aralıklarında 58 ve 111 boşta kalıyor (<58 / 59–110 / >111).",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** Buss-Perry Saldırganlık Ölçeği\n- **Excel sayfa adı:** `BUSS PERRY SALDIRGANLIK ÖLÇEĞİ`\n- **Madde sayısı:** 29\n- **Yanıt aralığı:** 1–5\n- **Hesaplanan çıktılar (5):** Fiziksel saldırganlık, Sözel saldırganlık, Öfke, Düşmanlık, Toplam\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> Kesme aralıklarında 58 ve 111 boşta kalıyor (<58 / 59–110 / >111).\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 5,
+    "sheet": "TEMPS-A",
+    "name": "TEMPS-A",
+    "title": "[Doğrulama] TEMPS-A — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "Alt ölçek madde blokları ve kesme puanları teyit edilemedi.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** TEMPS-A\n- **Excel sayfa adı:** `TEMPS-A`\n- **Madde sayısı:** 99\n- **Yanıt aralığı:** 0–1\n- **Hesaplanan çıktılar (5):** Depresif, Siklotimik, Hipertimik, İrritabl, Anksiyöz\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> Alt ölçek madde blokları ve kesme puanları teyit edilemedi.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 6,
+    "sheet": "CONNERS ÖĞRETMEN",
+    "name": "Conners Öğretmen (CTRS-28)",
+    "title": "[Doğrulama] Conners Öğretmen (CTRS-28) — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "Satır 2–4 yeniden yazıldı (Goyette anahtarı). Dereboy ve ark. Türkçe uyarlamasının madde dağılımıyla mutlaka karşılaştırın.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** Conners Öğretmen (CTRS-28)\n- **Excel sayfa adı:** `CONNERS ÖĞRETMEN`\n- **Madde sayısı:** 28\n- **Yanıt aralığı:** 0–3\n- **Hesaplanan çıktılar (4):** Dikkat Eksikliği ve Edilgenlik, Hiperaktivite, Davranım sorunu, Hiperaktivite İndeksi\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> Satır 2–4 yeniden yazıldı (Goyette anahtarı). Dereboy ve ark. Türkçe uyarlamasının madde dağılımıyla mutlaka karşılaştırın.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 7,
+    "sheet": "CONNERS EBEVEYN",
+    "name": "Conners Ebeveyn (CPRS-48)",
+    "title": "[Doğrulama] Conners Ebeveyn (CPRS-48) — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "Notlarla tutarlı; ancak Goyette (1978) CPRS-48 anahtarından farklı (ör. davranım sorunu 21, 22, 33, 34, 39 yerine 17, 29, 35, 36, 38). Dereboy Türkçe anahtarıysa sorun yok; teyit edin.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** Conners Ebeveyn (CPRS-48)\n- **Excel sayfa adı:** `CONNERS EBEVEYN`\n- **Madde sayısı:** 48\n- **Yanıt aralığı:** 0–3\n- **Hesaplanan çıktılar (6):** DAVRANIM SORUNU, ATAKLIK/HİPERAKTİVİTE, ÖĞRENME SORUNU, KAYGI, PSİKOSOMATİK, TOPLAM\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> Notlarla tutarlı; ancak Goyette (1978) CPRS-48 anahtarından farklı (ör. davranım sorunu 21, 22, 33, 34, 39 yerine 17, 29, 35, 36, 38). Dereboy Türkçe anahtarıysa sorun yok; teyit edin.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 8,
+    "sheet": "PIERS HARRIS OZ KAVRAMI",
+    "name": "Piers-Harris Öz Kavramı Ölçeği",
+    "title": "[Doğrulama] Piers-Harris Öz Kavramı Ölçeği — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "Alt ölçekler ve toplam iç tutarlı (her madde toplamda ve alt ölçeklerde aynı yönde). Türkçe anahtarla teyit edilemedi.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** Piers-Harris Öz Kavramı Ölçeği\n- **Excel sayfa adı:** `PIERS HARRIS OZ KAVRAMI`\n- **Madde sayısı:** 80\n- **Yanıt aralığı:** 0–1\n- **Hesaplanan çıktılar (7):** MUTLULUK-DOYUM:, KAYGI:, POPÜLARİTE, SOSYAL BEĞENİRLİK, GÖZDE OLMA :, DAVRANIŞ VE UYUM/KONFORMİTE :, FİZİKSEL GÖRÜNÜM :, ZİHİNSEL VE OKUL DURUMU :, TOPLAM PUAN\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> Alt ölçekler ve toplam iç tutarlı (her madde toplamda ve alt ölçeklerde aynı yönde). Türkçe anahtarla teyit edilemedi.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 9,
+    "sheet": "LİEBOWİTZ SOSYAL KAYGI",
+    "name": "Liebowitz Sosyal Kaygı Ölçeği (LSAS)",
+    "title": "[Doğrulama] Liebowitz Sosyal Kaygı Ölçeği (LSAS) — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "Kesme aralıklarının sınırları çakışıyor (65, 80, 95 iki aralıkta).",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** Liebowitz Sosyal Kaygı Ölçeği (LSAS)\n- **Excel sayfa adı:** `LİEBOWİTZ SOSYAL KAYGI`\n- **Madde sayısı:** 48\n- **Yanıt aralığı:** 0–3\n- **Hesaplanan çıktılar (3):** KAYGI, KAÇINMA, TOPLAM\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> Kesme aralıklarının sınırları çakışıyor (65, 80, 95 iki aralıkta).\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 10,
+    "sheet": "PARI",
+    "name": "Aile Hayatı ve Çocuk Yetiştirme Tutum Ölçeği (PARI)",
+    "title": "[Doğrulama] Aile Hayatı ve Çocuk Yetiştirme Tutum Ölçeği (PARI) — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "Demokratik tutum alt ölçeğinde yalnız 2, 29, 44 ters puanlanıyor; Türkçe PARI anahtarıyla teyit edin.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** Aile Hayatı ve Çocuk Yetiştirme Tutum Ölçeği (PARI)\n- **Excel sayfa adı:** `PARI`\n- **Madde sayısı:** 60\n- **Yanıt aralığı:** 1–4\n- **Hesaplanan çıktılar (5):** Aşırı Koruyuculuk, Demokratik Tutum ve Eşitlik Tanıma, Ev Kadınlığı Rolünü Reddetme, Geçimsizlik, Sıkı Disiplin\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> Demokratik tutum alt ölçeğinde yalnız 2, 29, 44 ters puanlanıyor; Türkçe PARI anahtarıyla teyit edin.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 11,
+    "sheet": "BRIEF-Öğretmen",
+    "name": "BRIEF Öğretmen",
+    "title": "[Doğrulama] BRIEF Öğretmen — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "Tutarsızlık/olumsuzluk formülleri ebeveyn formundan kopyalanmış; öğretmen madde çiftleriyle güncellenmeli.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** BRIEF Öğretmen\n- **Excel sayfa adı:** `BRIEF-Öğretmen`\n- **Madde sayısı:** 86\n- **Yanıt aralığı:** 1–3\n- **Hesaplanan çıktılar (14):** Bastırma (Inhibit), Set Değiştirme (Shift), Duygusal Kontrol (Emotional Control), Başlatma (Initiate), Çalışma Belleği (Working Memory), Planlama/Organize Etme (Plan/Organize), Düzenli Olma (Organization of Materials), İzleme (Monitor), Davranışsal Düzenleme İndeksi, Üstbiliş İndeksi, Global Yönetici Puanı:, Toplam Puan:, Tutarsızlık Ölçeği (Inconsistency), Olumsuzluk Ölçeği (Negativity)\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> Tutarsızlık/olumsuzluk formülleri ebeveyn formundan kopyalanmış; öğretmen madde çiftleriyle güncellenmeli.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 12,
+    "sheet": "Çocukluk Dönemi Kronotipi Anket",
+    "name": "Çocukluk Dönemi Kronotip Anketi (17–26)",
+    "title": "[Doğrulama] Çocukluk Dönemi Kronotip Anketi (17–26) — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "a=0…e=4 kodlamayla 10 maddenin aralığı 0–40 olur; ≤23 / ≥33 kesmeleri özgün CCTQ’da 1–5 kodlamalı 10–49 aralığı içindir. Türkçe form kodlaması 1–5 ise kesmeler bu sayfada ~10 puan düşük okunur.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** Çocukluk Dönemi Kronotip Anketi (17–26)\n- **Excel sayfa adı:** `Çocukluk Dönemi Kronotipi Anket`\n- **Madde sayısı:** 10\n- **Yanıt aralığı:** 0–4\n- **Hesaplanan çıktılar (1):** TOPLAM PUAN\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> a=0…e=4 kodlamayla 10 maddenin aralığı 0–40 olur; ≤23 / ≥33 kesmeleri özgün CCTQ’da 1–5 kodlamalı 10–49 aralığı içindir. Türkçe form kodlaması 1–5 ise kesmeler bu sayfada ~10 puan düşük okunur.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 13,
+    "sheet": "AÇIK AGRESYON ÖLÇEĞİ",
+    "name": "Açık Agresyon Ölçeği",
+    "title": "[Doğrulama] Açık Agresyon Ölçeği — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "Özgün OAS ağırlıkları sözel ×1, eşya ×2, kendine ×3, başkalarına ×4’tür; sayfadaki +1/+2/+2 eklemeleri bu ağırlıklarla uyuşmuyor. Kullanılan Türkçe puanlamayı teyit edin.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** Açık Agresyon Ölçeği\n- **Excel sayfa adı:** `AÇIK AGRESYON ÖLÇEĞİ`\n- **Madde sayısı:** 5\n- **Yanıt aralığı:** belirtilmemiş\n- **Hesaplanan çıktılar (6):** sözel agresyon, Agresyon Skoru, eşyalara karşı fiziksel agresyon, kendisine karşı fiziksel agresyon, başkalarına karşı fiziksel agresyon, müdahale\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> Özgün OAS ağırlıkları sözel ×1, eşya ×2, kendine ×3, başkalarına ×4’tür; sayfadaki +1/+2/+2 eklemeleri bu ağırlıklarla uyuşmuyor. Kullanılan Türkçe puanlamayı teyit edin.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 14,
+    "sheet": "BAPI-Ergen",
+    "name": "BAPI-Ergen",
+    "title": "[Doğrulama] BAPI-Ergen — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "Ağırlıklandırma (ortalama + B12, toplamda /2, /5, /6) teyit edilemedi.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** BAPI-Ergen\n- **Excel sayfa adı:** `BAPI-Ergen`\n- **Madde sayısı:** 25\n- **Yanıt aralığı:** belirtilmemiş\n- **Hesaplanan çıktılar (6):** Madde Kullanım Özellikleri, Tanı, Yaşam Üzerine Etkisi, Şiddetli İstek, Motivasyon, TOPLAM\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> Ağırlıklandırma (ortalama + B12, toplamda /2, /5, /6) teyit edilemedi.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 15,
+    "sheet": "Çocuklarda Yeme Davr. Anketi",
+    "name": "Çocuklarda Yeme Davranışı Anketi (ÇYDA)",
+    "title": "[Doğrulama] Çocuklarda Yeme Davranışı Anketi (ÇYDA) — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "Özgün CEBQ dağılımından farklı (ör. keyif alma 1,5,20,22; tokluk 3,17,21,26,30; seçicilik 7,10,16,24,32,33) ve özgünde 3, 4, 10, 16, 32 ters puanlanır. Türkçe uyarlamanın (Yılmaz ve ark. 2011) anahtarıyla teyit edin.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** Çocuklarda Yeme Davranışı Anketi (ÇYDA)\n- **Excel sayfa adı:** `Çocuklarda Yeme Davr. Anketi`\n- **Madde sayısı:** 35\n- **Yanıt aralığı:** 1–5\n- **Hesaplanan çıktılar (8):** Gıda heveslisi, Duyusal aşırı yeme, Gıdadan keyif alma, İçme tutkusu, Tokluk heveslisi, Yavaş yeme, Duyusal az yeme, Yemek seçiciliği\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> Özgün CEBQ dağılımından farklı (ör. keyif alma 1,5,20,22; tokluk 3,17,21,26,30; seçicilik 7,10,16,24,32,33) ve özgünde 3, 4, 10, 16, 32 ters puanlanır. Türkçe uyarlamanın (Yılmaz ve ark. 2011) anahtarıyla teyit edin.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 16,
+    "sheet": "Ebeveyn Stres Ölçeği",
+    "name": "Ebeveyn Stres Ölçeği",
+    "title": "[Doğrulama] Ebeveyn Stres Ölçeği — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "Uyumluluk/Talepkârlık/Yeterlik madde numaraları özgün PSI sırasından farklı (özgünde 28–38, 39–47, 48–60). Türkçe form sırası buysa sorun yok.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** Ebeveyn Stres Ölçeği\n- **Excel sayfa adı:** `Ebeveyn Stres Ölçeği`\n- **Madde sayısı:** 101\n- **Yanıt aralığı:** 1–5\n- **Hesaplanan çıktılar (16):** Dikkat Eksikliği/Hiperaktivite (DEH), Desteklenen Ebeveyn (DE), Duygu Durum (DU), Kabul Edilebilirlik (KE), Uyumluluk (UY), Talepkarlık (TA), Yeterlik (YE), Bağlanma (BA), Rolün Kısıtlanması (RO), Depresyon (DEP), Eş İlişkisi (EŞ), İzolasyon (İZ), Sağlık (SA), Çocuk Alanı Toplam, Ebeveyn Alanı Toplam, TOPLAM STRES\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> Uyumluluk/Talepkârlık/Yeterlik madde numaraları özgün PSI sırasından farklı (özgünde 28–38, 39–47, 48–60). Türkçe form sırası buysa sorun yok.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 17,
+    "sheet": "Ergenler İçin Sosyal Kaygı Ölçe",
+    "name": "Ergenler İçin Sosyal Kaygı Ölçeği (ESKÖ)",
+    "title": "[Doğrulama] Ergenler İçin Sosyal Kaygı Ölçeği (ESKÖ) — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "15. madde hem Genel hem Yeni Durumlar alt ölçeğinde; 2, 7, 11, 13, 16, 18. maddeler hiç kullanılmıyor (22 maddenin 4’ü dolgu olsa bile 18 puanlanan madde olmalı). Aydın ve Sütçü (2007) anahtarıyla teyit edin.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** Ergenler İçin Sosyal Kaygı Ölçeği (ESKÖ)\n- **Excel sayfa adı:** `Ergenler İçin Sosyal Kaygı Ölçe`\n- **Madde sayısı:** 22\n- **Yanıt aralığı:** 1–5\n- **Hesaplanan çıktılar (4):** Olumsuz Değerlendirilme Korkusu, Genel Durumlarda Sosyal Kaçınma ve Huzursuzluk, Yeni Durumlarda Sosyal Kaçınma ve Huzursuzluk, TOPLAM\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> 15. madde hem Genel hem Yeni Durumlar alt ölçeğinde; 2, 7, 11, 13, 16, 18. maddeler hiç kullanılmıyor (22 maddenin 4’ü dolgu olsa bile 18 puanlanan madde olmalı). Aydın ve Sütçü (2007) anahtarıyla teyit edin.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 18,
+    "sheet": "PSYRATS",
+    "name": "PSYRATS",
+    "title": "[Doğrulama] PSYRATS — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "Özgün PSYRATS’ta ters puanlanan madde yok; 11. madde ters alınıyor — Türkçe yönergeyle teyit edin.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** PSYRATS\n- **Excel sayfa adı:** `PSYRATS`\n- **Madde sayısı:** 17\n- **Yanıt aralığı:** 0–4\n- **Hesaplanan çıktılar (3):** İŞİTSEL VARSANILAR, SANRILAR, TOPLAM\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> Özgün PSYRATS’ta ters puanlanan madde yok; 11. madde ters alınıyor — Türkçe yönergeyle teyit edin.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 19,
+    "sheet": "PARQ",
+    "name": "PARQ (Ebeveyn-Ergen İlişki)",
+    "title": "[Doğrulama] PARQ (Ebeveyn-Ergen İlişki) — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "41 ve 45. maddeler iki alt ölçekte (notta haksızlık 45, formülde 41); 26. madde puanlanmıyor. Kaynakla teyit edin.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** PARQ (Ebeveyn-Ergen İlişki)\n- **Excel sayfa adı:** `PARQ`\n- **Madde sayısı:** 70\n- **Yanıt aralığı:** 0–1\n- **Hesaplanan çıktılar (9):** ÜÇGENLEŞME, ERGEN-BABA KOALİSYONU, ERGEN-ANNE KOALİSYONU, ANNE-BABA KOALİSYONU, BÜTÜNLEŞME, BÜTÜNLEŞME TERS  KOD, ONAYLANMA İHTİYACI, HAKSIZLIK, TOPLAM\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> 41 ve 45. maddeler iki alt ölçekte (notta haksızlık 45, formülde 41); 26. madde puanlanmıyor. Kaynakla teyit edin.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 20,
+    "sheet": "Akran İlişkileri Ölçeği",
+    "name": "Akran İlişkileri Ölçeği",
+    "title": "[Doğrulama] Akran İlişkileri Ölçeği — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "4. madde hem Bağlılık hem Sadakat’te; 5. madde hiçbir alt ölçekte yok. Muhtemelen birindeki 4 aslında 5 — kaynakla teyit edip düzeltin.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** Akran İlişkileri Ölçeği\n- **Excel sayfa adı:** `Akran İlişkileri Ölçeği`\n- **Madde sayısı:** 18\n- **Yanıt aralığı:** belirtilmemiş\n- **Hesaplanan çıktılar (4):** Bağlılık, Güven ve Özdeşim, Kendini Açma, Sadakat\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> 4. madde hem Bağlılık hem Sadakat’te; 5. madde hiçbir alt ölçekte yok. Muhtemelen birindeki 4 aslında 5 — kaynakla teyit edip düzeltin.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 21,
+    "sheet": "Anne Baba Tutum Ölç (ABTÖ)",
+    "name": "Anne Baba Tutum Ölçeği (ABTÖ)",
+    "title": "[Doğrulama] Anne Baba Tutum Ölçeği (ABTÖ) — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "Ters puanlama (4−x) ile yapılıyor; 1–4 Likert ise 5−x olmalı. 12. madde ters puanlanmıyor; teyit edin.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** Anne Baba Tutum Ölçeği (ABTÖ)\n- **Excel sayfa adı:** `Anne Baba Tutum Ölç (ABTÖ)`\n- **Madde sayısı:** 26\n- **Yanıt aralığı:** belirtilmemiş\n- **Hesaplanan çıktılar (3):** Kabul İlgi, Kontrol Denetleme, Psikolojik Özerklik\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> Ters puanlama (4−x) ile yapılıyor; 1–4 Likert ise 5−x olmalı. 12. madde ters puanlanmıyor; teyit edin.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  },
+  {
+    "no": 22,
+    "sheet": "ÇDÖ (CDI)",
+    "name": "Çocuklar İçin Depresyon Ölçeği (ÇDÖ / CDI)",
+    "title": "[Doğrulama] Çocuklar İçin Depresyon Ölçeği (ÇDÖ / CDI) — Türkçe uyarlama anahtarı teyidi",
+    "labels": [
+      "dogrulama-bekliyor",
+      "turkce-uyarlama"
+    ],
+    "flag": "Ters madde listesi Kovacs’ın özgün seçenek sırasına göredir; kullandığınız Türkçe formda a/b/c sırasının aynı olduğunu kontrol edin.",
+    "body": "## Ölçek Bilgisi\n\n- **Ölçek adı:** Çocuklar İçin Depresyon Ölçeği (ÇDÖ / CDI)\n- **Excel sayfa adı:** `ÇDÖ (CDI)`\n- **Madde sayısı:** 27\n- **Yanıt aralığı:** 1–3\n- **Hesaplanan çıktılar (2):** TOPLAM PUAN, Kesme (≥19)\n\n## Denetim Notu (Teyit Gereken Nokta)\n\n> Ters madde listesi Kovacs’ın özgün seçenek sırasına göredir; kullandığınız Türkçe formda a/b/c sırasının aynı olduğunu kontrol edin.\n\n## Kontrol Listesi\n\n- [ ] Türkçe geçerlik-güvenirlik makalesindeki özgün madde dağılımı kontrol edildi\n- [ ] Ters puanlanan maddeler ve yanıt kodlama aralığı doğrulandı\n- [ ] Kesme puanı / alt ölçek formülleri teyit edildi\n- [ ] Kaynak künyesi (DOI / PMID / tez / makale) yorum olarak eklendi\n- [ ] Gerekli güncelleme `olcek-puanlama.xlsx` ve `index.html` üzerinde yapılıp `tests/test_olcek_esitligi.py` ile doğrulandı\n"
+  }
+]

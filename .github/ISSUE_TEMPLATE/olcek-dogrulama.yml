@@ -1,0 +1,31 @@
+name: Ölçek Puanlama Anahtarı Doğrulaması
+description: Türkçe uyarlama makalesiyle bir ölçeğin madde dağılımını, ters maddelerini veya kesme puanını teyit/düzeltme bildirimi
+title: "[Doğrulama] "
+labels: ["turkce-uyarlama"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Türkçe geçerlik-güvenirlik makalesine dayanarak ölçek puanlama anahtarını teyit ettiğiniz veya hata bildirdiğiniz için teşekkürler.
+        **Lütfen ölçek madde metinlerini (telifli soru cümlelerini) paylaşmayın; yalnızca madde numaralarını ve puanlama kurallarını yazın.**
+  - type: input
+    id: olcek
+    attributes:
+      label: Ölçek adı / Excel sayfası
+      placeholder: "Örn. Conners Ebeveyn (CPRS-48) / CONNERS EBEVEYN"
+    validations:
+      required: true
+  - type: textarea
+    id: kaynak
+    attributes:
+      label: Türkçe uyarlama kaynağı (künye / DOI / PMID)
+      placeholder: "Yazarlar, Yıl, Makale başlığı, Dergi, DOI veya tez numarası"
+    validations:
+      required: true
+  - type: textarea
+    id: bulgu
+    attributes:
+      label: Mevcut formül ile makale arasındaki fark veya teyit sonucu
+      placeholder: "Örn. Davranım alt ölçeği madde numaraları ..., ters maddeler ..., yanıt aralığı 0–3"
+    validations:
+      required: true

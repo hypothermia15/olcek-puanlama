@@ -1,0 +1,26 @@
+name: Teknik Hata veya Hesaplama Sorunu
+description: Tarayıcı hesaplayıcısında veya Excel çalışma kitabında teknik/hesaplama hatası bildirin
+title: "[Hata] "
+labels: ["bug"]
+body:
+  - type: input
+    id: ortam
+    attributes:
+      label: Nerede yaşandı?
+      placeholder: "Tarayıcı hesaplayıcısı (Chrome/Safari) veya Excel / LibreOffice"
+    validations:
+      required: true
+  - type: input
+    id: olcek
+    attributes:
+      label: İlgili ölçek
+      placeholder: "Örn. Kısa Semptom Envanteri (KSE)"
+    validations:
+      required: true
+  - type: textarea
+    id: detay
+    attributes:
+      label: Beklenen ve gözlenen sonuç (örnek girişlerle)
+      placeholder: "Gerçek hasta bilgisi girmeyin; örnek madde puanlarını yazın."
+    validations:
+      required: true
