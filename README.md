@@ -4,6 +4,8 @@
 
 **Canlı uygulama:** https://hypothermia15.github.io/olcek-puanlama/
 
+![Önizleme](og-image.png)
+
 - **Tam gizlilik:** Tüm hesaplamalar yalnızca tarayıcıda yapılır; hiçbir hasta veya yanıt verisi sunucuya gönderilmez, kaydedilmez.
 - **Hızlı giriş ve SPSS aktarımı:** Maddeler tıklanarak ya da klavyeden rakam dizisiyle hızlıca girilebilir; sonuçlar özet metin veya tek satırlık SPSS çıktısı olarak kopyalanabilir.
 - **Çevrimdışı kullanım (PWA):** Poliklinik ve servis ortamında internet bağlantısı olmadan da çalışır.
