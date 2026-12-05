@@ -668,6 +668,7 @@ document.addEventListener('keydown',e=>{
 window.addEventListener('scroll',()=>{$('upBtn').hidden=(window.scrollY||0)<420},{passive:true});
 $('upBtn').onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
 
+if(location.hostname.endsWith('github.io')&&Date.now()<Date.parse('2026-12-12T00:00:00+03:00')){document.querySelectorAll('a[href*="miracbarisusta.com/rehberler"]').forEach(a=>{a.href='https://github.com/hypothermia15#rehberler'});}
 const last=store.get('olc:last');cur=Number.isInteger(last)&&DEFS[last]?last:0;fillSel('');load(cur);
 }
 </script><script>if('serviceWorker'in navigator&&location.protocol.startsWith('http')){navigator.serviceWorker.register('./sw.js').catch(()=>{});}</script>

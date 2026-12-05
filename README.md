@@ -1,3 +1,6 @@
+> [!TIP]
+> **Canlı Uygulama (GitHub Pages):** [**Rehberi Doğrudan Aç →**](https://hypothermia15.github.io/olcek-puanlama/) · **Tüm 27 Rehber:** [GitHub Ana Sayfa](https://github.com/hypothermia15#rehberler) *(12 Aralık 2026 itibarıyla [miracbarisusta.com](https://miracbarisusta.com/rehberler/)'da da yayında)*
+
 # Ölçek Puanlama
 
 Çocuk ve ergen psikiyatrisinde kullanılan **51 ölçeğin** doğrulanmış ham puanlama formülleri: etkileşimli tarayıcı hesaplayıcısı, canlı SVG profil grafikleri ve eşlenik Excel çalışma kitabı.
