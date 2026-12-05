@@ -1,8 +1,9 @@
 'use strict';
-const CACHE = 'olcek-puanlama-v1';
+const CACHE = 'olcek-puanlama-v2';
 const ASSETS = [
   './',
   './index.html',
+  './assets/img/kapak-levha.jpg',
   './favicon.svg',
   './manifest.webmanifest',
   './icon-192.png',

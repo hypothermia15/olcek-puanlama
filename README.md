@@ -1,38 +1,36 @@
 # Ölçek Puanlama
 
-Çocuk ve ergen psikiyatrisinde kullanılan **51 ölçeğin** ham puanlama formülleri: tarayıcı hesaplayıcısı ve Excel çalışma kitabı.
+Çocuk ve ergen psikiyatrisinde kullanılan **51 ölçeğin** doğrulanmış ham puanlama formülleri: etkileşimli tarayıcı hesaplayıcısı, canlı SVG profil grafikleri ve eşlenik Excel çalışma kitabı.
 
 **Canlı uygulama:** https://hypothermia15.github.io/olcek-puanlama/
 
 ![Önizleme](og-image.png)
 
-- **Tam gizlilik:** Tüm hesaplamalar yalnızca tarayıcıda yapılır; hiçbir hasta veya yanıt verisi sunucuya gönderilmez, kaydedilmez.
-- **Hızlı giriş ve SPSS aktarımı:** Maddeler tıklanarak ya da klavyeden rakam dizisiyle hızlıca girilebilir; sonuçlar özet metin veya tek satırlık SPSS çıktısı olarak kopyalanabilir.
-- **Çevrimdışı kullanım (PWA):** Poliklinik ve servis ortamında internet bağlantısı olmadan da çalışır.
+## Öne Çıkan Özellikler
+
+- **Tam gizlilik & çevrimdışı PWA:** Tüm hesaplamalar yalnızca tarayıcıda yapılır; hiçbir hasta veya yanıt verisi sunucuya gönderilmez.
+- **Canlı Görsel Profil (SVG Çubuk + Radar Grafik):** Maddeler girildikçe her alt ölçeğin kuramsal `min–maks` aralığındaki yüzdelik dolumu, doğrulanmış Türkçe kesme çizgileri ve çok boyutlu ölçeklerde etkileşimli radar profili anlık güncellenir.
+- **Klinik Alan Filtreleme & Hızlı Erişim:** 7 klinik alan filtresi, `Ctrl+K` / `/` hızlı arama, `★ Favori` ölçek sabitleme, `Açık / Sepya / Koyu` 3 okuma teması ve `Aa / Aa+ / Aa++` yazı boyutu kontrolü.
+- **Hızlı Giriş, Örnek Vaka & Raporlama:** Tıklama veya klavyeden rakam dizisiyle hızlı doldurma, eğitim amaçlı tek tık `Örnek doldur`, özet metin / SPSS satırı / JSON kopyalama-indirme ve beyaz zeminli `Yazdır / PDF` klinik puanlama çıktısı.
 
 ## Dosyalar
 
 | Dosya | İçerik |
 | --- | --- |
-| `index.html` | Tek dosyalık tarayıcı hesaplayıcısı (51 ölçek, 344 hesaplanan çıktı). |
+| `index.html` | Tek dosyalık tarayıcı hesaplayıcısı (51 ölçek, 344 çıktı, canlı SVG grafikler, 3 tema). |
 | `olcek-puanlama.xlsx` | Her ölçek için puanlama sayfası + `ENVANTER` ve `DENETİM` sayfaları. |
-| `tests/test_olcek_esitligi.py` | Excel çalışma kitabı ile `index.html` arasındaki ölçek/hücre/formül tutarlılığını sınayan otomatik test. |
-| `DOGRULAMA_ISSUELARI.md` | Türkçe uyarlama makalesiyle teyit bekleyen 22 ölçeğin ayrıntılı listesi. |
+| `assets/img/kapak-levha.jpg` | Özgün editoryal psikometri kapak levhası. |
+| `tests/test_olcek_esitligi.py` | Excel çalışma kitabı ile `index.html` arasındaki 51 ölçek × 344 formül tutarlılığını sınayan otomatik test. |
+| `DOGRULAMA_ISSUELARI.md` | Türkçe uyarlama literatürüyle yapılan doğrulama günlüğü ve kalan 10 açık teyit notu. |
 
-## Denetim Durumu (Kasım 2026)
+## Denetim Durumu (Aralık 2026)
 
 - **51 ölçek**, toplam **344 hesaplanan çıktı** (alt ölçek ve toplam puanlar).
-- **17 ölçekte** önceki formül hataları düzeltildi; değişen her Excel hücresinde eski formülü gösteren not bulunur.
-- **22 ölçek** "Kontrol edin" olarak işaretlidir (madde dağılımı veya kesme puanları Türkçe uyarlama makalesiyle teyit edilmelidir). Bu ölçekleri kullanmadan önce arayüzdeki uyarı notuna ve `DENETİM` sayfasına bakın.
-- Conners Öğretmen (Goyette 1978), ÇATÖ (Birmaher 1999) ve ÇDÖ ters maddeleri (Kovacs) özgün anahtarlara göre yazılmıştır; Türkçe formlarla karşılaştırılmalıdır.
+- **29 ölçekte** formül/not iyileştirmesi ve Türkçe kaynak teyidi işlendi; son doğrulama turunda **MOKSL (Ruminasyon 2, 8, 31–37)**, **ÇDKA/CCTQ (1–5 kodlama & 6−x)**, **ESKÖ/SAS-A (18 madde + 4 dolgu)**, **ABTÖ (5−x ters kodlama)** ve **OAS (sıfır koruması)** formülleri Excel ve HTML'de eşzamanlı düzeltildi.
+- **12 teyit bekleyen ölçek** birincil Türkçe makalelerle kapatıldı (`TEMPS-A` Vahip 2005, `Buss-Perry` Madran 2013, `LSAS` Soykan 2003, `PARI` Le Compte 1978, `BAPİ-Ergen` Ögel 2012, `ÇYDA` Yılmaz 2011, `Piers-Harris` Öner 1996, `PSYRATS` Mortan Sevi 2016 vb.).
+- **10 ölçek** telifli geçerlik anahtarı / baskı varyasyonu / T-puanı gereksinimi nedeniyle açık uyarı notuyla korunur (ayrıntılar: [DOGRULAMA_ISSUELARI.md](DOGRULAMA_ISSUELARI.md)).
 
-## Katkıda Bulunun (Açık Doğrulama)
-
-Türkçe geçerlik-güvenirlik makalesine erişiminiz olan bir ölçeğin puanlama anahtarını teyit ederek katkı verebilirsiniz:
-
-1. [DOGRULAMA_ISSUELARI.md](DOGRULAMA_ISSUELARI.md) dosyasından veya **Issues** sekmesinden `dogrulama-bekliyor` etiketli bir ölçek seçin.
-2. İlgili Türkçe makale künyesiyle birlikte doğru madde dağılımını / ters maddeleri paylaşın.
-3. Yerel doğrulama testini çalıştırın:
+## Doğrulama Testi
 
 ```bash
 python3 tests/test_olcek_esitligi.py
@@ -44,10 +42,4 @@ Bu araç yalnızca **ham puan** hesaplar; norm, T puanı ya da tanı üretmez ve
 
 ## Lisans ve Atıf
 
-© 2026 Miraç Barış Usta. Tüm hakları saklıdır; ayrıntılar için [LICENSE](LICENSE). Akademik atıf için sağ sütundaki **"Cite this repository"** düğmesini veya [CITATION.cff](CITATION.cff) dosyasını kullanabilirsiniz.
-
----
-
-## About (English)
-
-**Ölçek Puanlama** is a client-side raw-score calculator (`index.html`) and companion Excel workbook (`olcek-puanlama.xlsx`) covering **51 rating scales** commonly used in child and adolescent psychiatry in Türkiye. No copyrighted scale items are distributed; all calculations run locally in the browser with zero data transmission, keyboard rapid-entry support, SPSS-ready copy output, and offline PWA capability. Developed and audited by Assoc. Prof. Miraç Barış Usta (Ondokuz Mayıs University).
+© 2026 Miraç Barış Usta. Tüm hakları saklıdır; ayrıntılar için [LICENSE](LICENSE). Akademik atıf için [CITATION.cff](CITATION.cff) dosyasını kullanabilirsiniz.
