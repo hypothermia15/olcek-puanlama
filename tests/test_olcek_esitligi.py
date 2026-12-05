@@ -90,6 +90,16 @@ def test_yapi_ve_xlsx():
     return defs, html_text
 
 
+
+def test_akran_iliskileri_xlsx(defs):
+    # Kaner (2000), tablo 2, s. 80: madde 4 Bağlılık, madde 5 Sadakat.
+    d = next(d for d in defs if d['sheet'] == 'Akran İlişkileri Ölçeği')
+    assert next(o for o in d['outputs'] if o['cell'] == 'C4')['deps'] == ['3', '5', '17']
+    cells = xlsx_sayfalari_oku(XLSX_PATH)[d['sheet']]
+    assert cells['C1']['formula'] == 'A1+A4+A10+A11+A12+A13+A15+A16'
+    assert cells['C4']['formula'] == 'A3+A5+A17'
+    print('[OK] Akran İlişkileri: Excel formülleri ve web madde eşleşmesi doğrulandı.')
+
 def test_js_motoru(html_text: str):
     if not shutil.which('node'):
         print('[ATLANDI] Node.js bulunamadığı için JS motoru çalışma testi atlandı.')
@@ -131,6 +141,23 @@ for (const d of DEFS) {
     if (r.missing < 1) errors.push(`${d.sheet} (boş) ${r.cell}: missing 0 döndü`);
   }
 }
+
+// Madde 4 ve 5'in etkisini birbirinden ayır; ortak uç değerler hatayı yakalamaz.
+const akran = DEFS.find(d => d.sheet === 'Akran İlişkileri Ölçeği');
+const akranEngine = makeEngine(akran);
+const temel = Object.fromEntries(akran.items.map(id => [id, 1]));
+const puan = answers => akranEngine(answers).map(r => [r.value, r.missing]);
+for (const [label, answers, expected] of [
+  ['temel', temel, [[8, 0], [4, 0], [3, 0], [3, 0]]],
+  ['madde 4', {...temel, '4': 2}, [[9, 0], [4, 0], [3, 0], [3, 0]]],
+  ['madde 5', {...temel, '5': 2}, [[8, 0], [4, 0], [3, 0], [4, 0]]],
+  ['madde 5 eksik', Object.fromEntries(Object.entries(temel).filter(([id]) => id !== '5')),
+   [[8, 0], [4, 0], [3, 0], [2, 1]]],
+]) {
+  if (JSON.stringify(puan(answers)) !== JSON.stringify(expected)) {
+    errors.push(`Akran İlişkileri (${label}): ${JSON.stringify(puan(answers))}`);
+  }
+}
 if (errors.length) {
   console.error('JS MOTOR HATALARI:\n' + errors.slice(0, 20).join('\n'));
   process.exit(1);
@@ -153,5 +180,6 @@ console.log(`[OK] JS hesaplama motoru doğrulandı: ${DEFS.length} ölçek × 4 
 
 
 if __name__ == '__main__':
-    _, html_text = test_yapi_ve_xlsx()
+    defs, html_text = test_yapi_ve_xlsx()
+    test_akran_iliskileri_xlsx(defs)
     test_js_motoru(html_text)
