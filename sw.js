@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'olcek-puanlama-v2';
+const CACHE = 'olcek-puanlama-v3';
 const ASSETS = [
   './',
   './index.html',

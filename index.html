@@ -160,6 +160,11 @@ aside h2{font-size:21px;margin:0 0 4px}
 .r.na .fig-n{color:var(--mute)}
 .grp{font:700 11.5px Inter;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);margin:12px 0 2px}
 .acts{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}
+.jmp-btn{font:700 11.5px Inter,sans-serif;padding:3px 9px;border-radius:999px;border:1px solid var(--accent);background:var(--cur-bg);color:var(--accent);cursor:pointer}
+.jmp-btn:hover{filter:brightness(.96)}
+.eco-bar{margin-top:12px;padding-top:11px;border-top:1px dashed var(--line);display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px;color:var(--mute)}
+.eco-link{display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border-radius:999px;background:var(--paper2);border:1px solid var(--line);color:var(--ink);font-weight:600;text-decoration:none;font-size:12px}
+.eco-link:hover{border-color:var(--sel);color:var(--sel)}
 .toast{min-height:20px;font-size:13px;font-weight:600;color:var(--ok);margin-top:7px}
 .bar{display:none}
 .foot{color:var(--mute);font-size:13px;max-width:72ch;margin-top:18px;line-height:1.55}
@@ -269,12 +274,14 @@ aside h2{font-size:21px;margin:0 0 4px}
   </div>
   <div class="res" id="res"></div>
   <div class="acts">
-   <button type="button" class="btn pri" id="cpy">Özet kopyala</button>
+   <button type="button" class="btn pri" id="cpyNote" title="Poliklinik dosyasına yapıştırmaya hazır Türkçe cümle özeti kopyala">📋 Klinik not kopyala</button>
+   <button type="button" class="btn" id="cpy">Tablo kopyala</button>
    <button type="button" class="btn" id="cpyraw">SPSS satırı</button>
    <button type="button" class="btn" id="expJson">JSON indir</button>
    <button type="button" class="btn" id="prtBtn">Yazdır / PDF</button>
   </div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="eco-bar" id="ecoBar"></div>
  </aside>
 </main>
 <button type="button" class="up-btn" id="upBtn" hidden aria-label="Yukarı çık">↑ Yukarı</button>
@@ -573,9 +580,25 @@ function renderViz(d,res){
  $('cutStrip').innerHTML=cHtml;
 }
 
+function scaleCrsBoard(d){
+ const s=(d.name+' '+d.sheet).toLocaleLowerCase('tr');
+ if(/conners|moya|brief|dürtü|dikkat|dehb/.test(s))return{lbl:'ÇRS Soru Bankası · DEHB Değerlendirme',url:'https://hypothermia15.github.io/crs-soru-bankasi/#pano/dehb-6'};
+ if(/srs|otizm|cars|m-chat|abc/.test(s))return{lbl:'ÇRS Soru Bankası · OSB Değerlendirme',url:'https://hypothermia15.github.io/crs-soru-bankasi/#pano/osb-6'};
+ if(/okb|moksl|kaygı|stai|liebowitz|scared|rcads|anksiyete/.test(s))return{lbl:'ÇRS Soru Bankası · Kaygı & OKB Ölçekleri',url:'https://hypothermia15.github.io/crs-soru-bankasi/#pano/kaygi-6'};
+ if(/uyku|kronotip|çuaa/.test(s))return{lbl:'ÇRS Soru Bankası · Uyku & K-L Değerlendirme',url:'https://hypothermia15.github.io/crs-soru-bankasi/#pano/kl_uyku-6'};
+ if(/travma|ççtö|yas/.test(s))return{lbl:'ÇRS Soru Bankası · Travma Değerlendirme',url:'https://hypothermia15.github.io/crs-soru-bankasi/#pano/travma-6'};
+ if(/bapi|agresyon|saldırgan|davranım/.test(s))return{lbl:'ÇRS Soru Bankası · Davranım & Madde Ölçekleri',url:'https://hypothermia15.github.io/crs-soru-bankasi/#pano/davranim-6'};
+ if(/yeme|çyda/.test(s))return{lbl:'ÇRS Soru Bankası · Yeme Bozuklukları Ölçekleri',url:'https://hypothermia15.github.io/crs-soru-bankasi/#pano/yeme-6'};
+ if(/tald|sumd|içgörü|psikoz|panss/.test(s))return{lbl:'ÇRS Soru Bankası · Psikoz Değerlendirme',url:'https://hypothermia15.github.io/crs-soru-bankasi/#pano/psikoz-6'};
+ return{lbl:'ÇRS Soru Bankası · Değerlendirme Panoları',url:'https://hypothermia15.github.io/crs-soru-bankasi/#pano/dep-6'};
+}
+
 function calc(){
  const d=DEFS[cur],r=eng(ans),done=d.items.filter(i=>ans[i]!==undefined).length,pct=100*done/d.items.length;
- $('ostat').innerHTML=`<span><b>${done}/${d.items.length}</b> madde girildi (${Math.round(pct)}%)</span>`;
+ const firstMissIdx=d.items.findIndex(i=>ans[i]===undefined);
+ $('ostat').innerHTML=`<span><b>${done}/${d.items.length}</b> madde girildi (${Math.round(pct)}%)</span>`+(done>0&&firstMissIdx>=0?`<button type="button" class="jmp-btn" id="jmpMiss">Boş maddeye git (#${esc(d.items[firstMissIdx])})</button>`:'');
+ const jb=$('jmpMiss');
+ if(jb)jb.onclick=()=>{focus=firstMissIdx;paint();const el=$('i'+firstMissIdx);if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.focus();}};
  $('pbar').style.width=pct+'%';
  $('topProg').style.width=pct+'%';
  $('bstat').textContent=`${done}/${d.items.length} · ${d.name.slice(0,24)}`;
@@ -589,6 +612,8 @@ function calc(){
   h+=`<div class="r ${top?'top':''} ${miss?'na':''}"><span>${esc(x.label.replace(/:$/,''))}${miss?`<small>${x.missing} madde eksik</small>`:''}</span><span class="fig-n">${miss?'—':esc(fmt(x.value))}</span></div>`;
  });
  $('res').innerHTML=h;window._last=r;
+ const br=scaleCrsBoard(d);
+ $('ecoBar').innerHTML=`<span>İlgili rehberler:</span><a class="eco-link" href="${esc(br.url)}" target="_blank" rel="noopener">${esc(br.lbl)} ↗</a><a class="eco-link" href="https://hypothermia15.github.io/psikofarmarehber/" target="_blank" rel="noopener">Psikofarmakoloji ↗</a>`;
 }
 
 const THEMES={light:{lbl:'☀ Açık',c:'#00463c',ad:'Açık tema'},sepia:{lbl:'◐ Sepya',c:'#17473f',ad:'Sepya okuma teması'},dark:{lbl:'☾ Koyu',c:'#06312a',ad:'Koyu tema'}};
@@ -647,6 +672,13 @@ $('undo').onclick=()=>{const h=hist.pop();if(!h)return;if(h[0]==='__batch__')ans
 $('clr').onclick=()=>{hist.push(['__batch__',JSON.stringify(ans)]);ans={};focus=0;store.set('olc:'+DEFS[cur].sheet,ans);calc();paint();toast('Temizlendi (Geri al ile dönebilirsiniz)')};
 function toast(t){$('toast').textContent=t;clearTimeout(window._tt);window._tt=setTimeout(()=>$('toast').textContent='',3500)}
 async function copy(t){try{await navigator.clipboard.writeText(t);toast('Panoya kopyalandı')}catch(e){toast('Kopyalanamadı; metni seçip kopyalayın')}}
+$('cpyNote').onclick=()=>{
+ const d=DEFS[cur],done=d.items.filter(i=>ans[i]!==undefined).length,dt=new Date().toISOString().slice(0,10);
+ const parts=window._last.filter(x=>!x.missing).map(x=>`${x.label.replace(/:$/,'')}: ${fmt(x.value)}`);
+ const cutPills=Array.from(document.querySelectorAll('#cutStrip .cut-pill')).map(el=>el.textContent.trim());
+ const note=`[${dt}] ${d.name} (${done}/${d.items.length} madde) — `+(parts.length?parts.join('; '):'tamamlanmış alt ölçek yok')+(cutPills.length?` | Tarama yorumu: ${cutPills.join(', ')}`:'')+'.';
+ copy(note);
+};
 $('cpy').onclick=()=>copy(DEFS[cur].name+'\n'+window._last.map(x=>x.label.replace(/:$/,'')+'\t'+(x.missing?'eksik':fmt(x.value))).join('\n'));
 $('cpyraw').onclick=()=>{const d=DEFS[cur];copy(d.items.map(i=>ans[i]===undefined?'':ans[i]==='NA'?'':ans[i]).join('\t')+'\t'+window._last.map(x=>x.missing||typeof x.value!=='number'?'':String(x.value).replace('.',',')).join('\t'))};
 $('expJson').onclick=()=>{
